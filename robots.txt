@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://papaya-beijinho-932d0c.netlify.app/sitemap.xml
